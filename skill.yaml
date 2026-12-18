@@ -1,0 +1,9 @@
+name: design-delivery-review
+title: 设计师交付前评审
+description: 设计师在 JIT 流程中用 AI 写代码交付 UI/UX 层后、交付前的自检：与产品 spec 和 demo 核对需求匹配，检查 UI/UX 一致性（含组件复用与 Token），并从用户全流程校验主线与支线是否遗漏；全程以选项问答与设计师沟通，最后只出一份总报告。
+triggers:
+  - 交付前评审
+  - 交付前检查
+  - 自检
+  - delivery review
+  - pre-delivery check
